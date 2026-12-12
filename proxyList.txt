@@ -2,8 +2,8 @@
 156.154.245.83,443,AE,Arbor Cloud
 94.177.8.10,443,AT,Alwyzon, a trading name of Hohl IT e.U.
 170.64.152.77,7443,AU,DigitalOcean, LLC
-125.7.24.251,443,AU,Macquarie Telecom
 45.77.236.204,443,AU,Vultr Holdings, LLC
+125.7.24.251,443,AU,Macquarie Telecom
 152.67.101.72,23010,AU,Oracle Public Cloud
 192.9.190.80,23862,AU,Oracle Corporation
 130.162.193.183,15401,AU,Oracle Public Cloud
@@ -18,6 +18,7 @@
 172.98.207.58,443,CA,CENTRILOGICCANADA
 91.245.225.69,443,CH,GLB Bulut Teknolojisi Limited Sirketi
 185.195.69.200,8443,CH,Datasource AG
+178.208.76.68,443,CZ,Iron Hosting Centre Ltd., London, UK (mchost)
 91.107.166.26,2053,DE,Hetzner Online GmbH
 91.107.166.26,8888,DE,Hetzner Online GmbH
 141.147.10.210,8881,DE,Oracle Corporation
@@ -28,8 +29,8 @@
 37.120.186.205,2087,DE,netcup GmbH
 88.198.18.246,8443,DE,HOS-512604
 91.107.166.111,2053,DE,Hetzner Online GmbH
-91.107.166.111,8888,DE,Hetzner Online GmbH
 139.162.145.35,2053,DE,139.162.0.0/16
+91.107.166.111,8888,DE,Hetzner Online GmbH
 91.149.223.242,443,DE,Baxet Group Inc.
 194.39.204.118,65535,DE,Webhosting24 GmbH
 185.66.165.51,443,DE,Perfecto Mobile UK Ltd (/24 used in Germany)
@@ -72,6 +73,7 @@
 135.181.250.100,8443,FI,Hetzner Online GmbH
 139.28.221.213,48004,FI,PSERVERS Enterprise Network
 185.112.82.28,443,FI,Creanova
+193.124.190.40,2053,FI,FIRST SERVER, SOCIEDAD LIMITADA
 194.53.54.84,2053,FI,PSERVERS Enterprise Network
 194.53.54.84,8443,FI,PSERVERS Enterprise Network
 95.216.140.177,443,FI,Hetzner Online GmbH
@@ -92,8 +94,8 @@
 185.66.164.51,443,GB,Perfecto Mobile UK LTD
 159.65.94.176,8080,GB,DigitalOcean, LLC
 103.13.208.242,443,GB,O.M.C. COMPUTERS & COMMUNICATIONS LTD
-104.128.190.209,443,GB,365 Group LLC
 109.169.76.23,443,GB,Iomart Managed Services Limited
+104.128.190.209,443,GB,365 Group LLC
 198.244.235.173,179,GB,OVH Ltd
 221.125.10.8,57537,HK,HGC Global Communications Limited
 36.95.152.58,12137,ID,PT Telekomunikasi Indonesia
@@ -110,8 +112,8 @@
 45.76.198.248,443,JP,Vultr Holdings, LLC
 150.230.5.34,45681,JP,Oracle Corporation
 139.162.102.152,7002,JP,Akamai Connected Cloud / Linode
-150.230.214.172,16957,JP,Oracle Corporation
 149.28.21.106,443,JP,Vultr Holdings, LLC
+150.230.214.172,16957,JP,Oracle Corporation
 140.83.57.20,13118,JP,imported inetnum object for OCPL-1
 138.2.59.96,10129,JP,Oracle Corporation
 138.2.49.197,587,JP,Oracle Corporation
@@ -126,10 +128,11 @@
 64.110.104.30,443,JP,Oracle Corporation
 144.24.87.69,50001,KR,Oracle Corp UK Ltd
 217.142.138.61,37914,KR,Oracle Svenska AB
-152.69.229.175,22558,KR,Oracle Corporation
 131.186.24.124,587,KR,Oracle Public Cloud
+152.69.229.175,22558,KR,Oracle Corporation
 132.226.21.116,6056,KR,Oracle Public Cloud
 152.67.211.114,58337,KR,Oracle Public Cloud
+140.238.5.75,13644,KR,Oracle Public Cloud
 132.145.84.148,39567,KR,Oracle Public Cloud
 152.70.89.135,587,KR,Oracle Corporation
 220.84.186.17,12568,KR,Korea Telecom
@@ -150,7 +153,6 @@
 93.113.171.31,443,NL,Baxet Group Inc.
 212.34.153.65,443,NL,Amsterdam, Netherlands
 81.22.132.183,443,NL,Internet Utilities Europe and Asia Limited
-66.151.42.104,443,NL,undefined
 66.151.42.239,443,NL,undefined
 195.123.219.254,1445,NL,Green Floid LLC
 81.22.132.136,443,NL,Internet Utilities Europe and Asia Limited
@@ -177,8 +179,8 @@
 103.102.228.113,443,NL,Individual Entrepreneur Anton Levin
 95.179.140.212,443,NL,JW Lucasweg 35
 146.190.236.144,443,NL,DigitalOcean, LLC
-193.178.172.225,2053,NL,SERVERS TECH FZCO
 193.109.69.78,8443,NL,HOSTKEY B.V.
+193.178.172.225,2053,NL,SERVERS TECH FZCO
 212.34.146.6,8443,NL,Amsterdam, Netherlands
 45.133.118.153,443,NL,Hizakura B.V.
 80.85.246.195,2053,NL,Amsterdam, Netherlands
@@ -197,28 +199,29 @@
 185.104.181.228,443,RO,DataNode DC SRL
 185.39.30.67,2053,RO,Friendhosting LTD
 38.180.100.80,443,RS,3NT SOLUTIONS LLP
-185.105.117.222,443,RU,PSERVERS Enterprise Network
-45.95.203.214,8443,RU,FIRST SERVER, SOCIEDAD LIMITADA
-45.95.203.214,2053,RU,FIRST SERVER, SOCIEDAD LIMITADA
+147.45.245.15,443,RU,JSC TIMEWEB
+94.242.53.158,2053,RU,SIA VEESP
+94.242.53.158,8443,RU,SIA VEESP
 45.82.80.96,443,SE,Internetport Sweden AB
 129.151.198.3,8443,SE,Oracle Corporation
 129.151.198.3,2053,SE,Oracle Corporation
 158.179.206.143,443,SE,oracle
 47.74.254.191,8900,SG,Alibaba Cloud - SG
+146.235.18.248,45137,SG,Oracle Corporation
 138.2.74.219,28616,SG,Cloudflare London, LLC
 129.150.36.188,53435,SG,Oracle Corporation
+143.42.66.91,443,SG,M1 Ltd
 164.52.2.100,443,SG,UCUL-SG
 164.52.2.99,443,SG,UCUL-SG
 164.52.2.98,443,SG,UCUL-SG
 168.138.165.174,443,SG,Oracle Public Cloud
-143.42.66.91,443,SG,Viewqwest Pte Ltd
 43.156.116.194,443,SG,6 COLLYER QUAY
 43.156.181.203,443,SG,16 COLLYER QUAY
 185.219.134.25,31564,TR,hostigger_datacenter_TR
 129.153.127.204,20756,US,Oracle Corporation
 107.173.250.62,444,US,RackNerd LLC
-23.94.43.51,443,US,RackNerd LLC
 23.95.113.61,443,US,RackNerd LLC
+23.94.43.51,443,US,RackNerd LLC
 107.173.87.103,443,US,RackNerd LLC
 162.219.120.218,443,US,Cluster Logic Inc
 159.65.162.90,4431,US,DigitalOcean, LLC
@@ -228,7 +231,6 @@
 150.230.168.70,50479,US,Oracle Corporation
 47.253.87.21,52315,US,Alibaba Cloud - US
 158.101.39.0,42979,US,Oracle Public Cloud
-91.149.239.206,443,US,BG-NETWORK
 192.9.228.70,14123,US,Oracle Corporation
 104.168.167.197,27213,US,HostPapa
 104.234.50.53,443,US,Private Customer
@@ -248,5 +250,6 @@
 43.130.105.166,65001,US,6 COLLYER QUAY
 43.130.105.166,65002,US,6 COLLYER QUAY
 45.151.132.228,19034,US,Spartan Host Ltd
+64.181.240.173,443,US,Oracle Corporation
 72.13.122.137,443,US,Total Uptime Technologies LLC
 74.121.150.129,8443,US,IT7 Networks Inc
